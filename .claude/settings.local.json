@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(grep -E \"\\\\.py$\")",
+      "Bash(git add *)",
+      "Bash(xargs -I {} dirname {})",
+      "Bash(xargs ls *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git commit -m 'fix: update MINIMAX default API endpoint to https://api.minimaxi.com/anthropic *)",
+      "Bash(git commit -m 'fix: correct MINIMAX API endpoint path to include /v1 *)",
+      "Bash(git commit -m 'fix: update MINIMAX endpoint and models to MiniMax-M2.7/M2.5 *)",
+      "Bash(git commit -m 'fix: use AnthropicClient for MINIMAX provider instead of OpenAI *)",
+      "Bash(git commit -m 'fix: correct MINIMAX endpoint to Anthropic format path *)",
+      "Bash(git commit -m 'fix: pass MINIMAX_API_KEY to AnthropicClient for authentication *)",
+      "Bash(git commit -m 'docs: add comprehensive guide for Chinese stock support *)",
+      "Bash(git commit -m 'docs: comprehensive guide on Analysts and custom news sources *)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
+    ]
+  }
+}
